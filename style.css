@@ -183,6 +183,10 @@ body {
 }
 
 
+.skill-card ul{
+    padding-left: 10px;
+    list-style: none;
+}
 
 .skill-card li {
     color: #526663;
