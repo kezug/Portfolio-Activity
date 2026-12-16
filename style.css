@@ -200,6 +200,7 @@ body {
 .projects {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 20px;
 }
 
@@ -210,7 +211,6 @@ body {
     border-radius: 10px;
     box-shadow: 3px 3px 10px #2a261e;
     display: flex;
-    justify-content: center;
     flex-direction: column;
 }
 
